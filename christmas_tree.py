@@ -173,7 +173,7 @@ def build_text():
     f_cn = load_font(FONT_SERIF, 14)
     f_hint = load_font(FONT_UI, 11)
 
-    title = "Merry Christmas Miss Wang"
+    title = "Merry Christmas My Baby"
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(glow)
     gd.text((CX, 58), title, font=f_script, fill=(255, 226, 186, 180), anchor="mm")
